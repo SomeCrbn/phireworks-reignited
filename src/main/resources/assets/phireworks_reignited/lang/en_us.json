@@ -1,0 +1,13 @@
+{
+  "itemGroup.phireworks_reignited": "Example Mod Tab",
+  "block.phireworks_reignited.example_block": "Example Block",
+  "item.phireworks_reignited.example_item": "Example Item",
+
+  "phireworks_reignited.configuration.title": "Phireworks: Reignited Configs",
+  "phireworks_reignited.configuration.section.phireworks_reignited.common.toml": "Phireworks: Reignited Configs",
+  "phireworks_reignited.configuration.section.phireworks_reignited.common.toml.title": "Phireworks: Reignited Configs",
+  "phireworks_reignited.configuration.items": "Item List",
+  "phireworks_reignited.configuration.logDirtBlock": "Log Dirt Block",
+  "phireworks_reignited.configuration.magicNumberIntroduction": "Magic Number Text",
+  "phireworks_reignited.configuration.magicNumber": "Magic Number"
+}

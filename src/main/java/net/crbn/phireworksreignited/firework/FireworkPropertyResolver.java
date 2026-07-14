@@ -2,11 +2,11 @@ package net.crbn.phireworksreignited.firework;
 
 import it.unimi.dsi.fastutil.ints.IntArrayList;
 import it.unimi.dsi.fastutil.ints.IntList;
-import net.crbn.phireworksreignited.launcher.LauncherBlockEntity;
-import net.crbn.phireworksreignited.launcher.LauncherConfiguration;
-import net.crbn.phireworksreignited.launcher.ShapeSelection;
-import net.crbn.phireworksreignited.launcher.TemplateMode;
-import net.crbn.phireworksreignited.launcher.ToggleMode;
+import net.crbn.phireworksreignited.blockentity.LauncherBlockEntity;
+import net.crbn.phireworksreignited.config.LauncherConfiguration;
+import net.crbn.phireworksreignited.config.ShapeSelection;
+import net.crbn.phireworksreignited.config.TemplateMode;
+import net.crbn.phireworksreignited.config.ToggleMode;
 import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.Container;

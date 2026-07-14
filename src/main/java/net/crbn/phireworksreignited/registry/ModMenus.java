@@ -1,7 +1,7 @@
 package net.crbn.phireworksreignited.registry;
 
 import net.crbn.phireworksreignited.PhireworksReignited;
-import net.crbn.phireworksreignited.launcher.menu.LauncherMenu;
+import net.crbn.phireworksreignited.menu.LauncherMenu;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.inventory.MenuType;
 import net.neoforged.bus.api.IEventBus;

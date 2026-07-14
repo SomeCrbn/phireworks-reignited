@@ -1,6 +1,8 @@
-package net.crbn.phireworksreignited.launcher;
+package net.crbn.phireworksreignited.block;
 
 import com.mojang.serialization.MapCodec;
+import net.crbn.phireworksreignited.blockentity.LauncherBlockEntity;
+import net.crbn.phireworksreignited.config.LaunchMode;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -118,7 +120,7 @@ public final class LauncherBlock extends BaseEntityBlock {
         return level.hasNeighborSignal(pos) || level.hasNeighborSignal(pos.above());
     }
 
-    static int getSignalStrength(Level level, BlockPos pos) {
+    public static int getSignalStrength(Level level, BlockPos pos) {
         return Math.max(level.getBestNeighborSignal(pos), level.getBestNeighborSignal(pos.above()));
     }
 }

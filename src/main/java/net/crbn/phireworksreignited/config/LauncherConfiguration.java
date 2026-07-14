@@ -1,4 +1,4 @@
-package net.crbn.phireworksreignited.launcher;
+package net.crbn.phireworksreignited.config;
 
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.util.Mth;

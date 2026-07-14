@@ -1,11 +1,11 @@
 package net.crbn.phireworksreignited.client.screen;
 
-import net.crbn.phireworksreignited.launcher.HeightMode;
-import net.crbn.phireworksreignited.launcher.LaunchMode;
-import net.crbn.phireworksreignited.launcher.ShapeSelection;
-import net.crbn.phireworksreignited.launcher.TemplateMode;
-import net.crbn.phireworksreignited.launcher.ToggleMode;
-import net.crbn.phireworksreignited.launcher.menu.LauncherMenu;
+import net.crbn.phireworksreignited.config.HeightMode;
+import net.crbn.phireworksreignited.config.LaunchMode;
+import net.crbn.phireworksreignited.config.ShapeSelection;
+import net.crbn.phireworksreignited.config.TemplateMode;
+import net.crbn.phireworksreignited.config.ToggleMode;
+import net.crbn.phireworksreignited.menu.LauncherMenu;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.Tooltip;

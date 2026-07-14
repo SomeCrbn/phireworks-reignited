@@ -1,8 +1,15 @@
-package net.crbn.phireworksreignited.launcher;
+package net.crbn.phireworksreignited.blockentity;
 
+import net.crbn.phireworksreignited.block.LauncherBlock;
+import net.crbn.phireworksreignited.config.HeightMode;
+import net.crbn.phireworksreignited.config.LaunchMode;
+import net.crbn.phireworksreignited.config.LauncherConfiguration;
+import net.crbn.phireworksreignited.config.ShapeSelection;
+import net.crbn.phireworksreignited.config.TemplateMode;
+import net.crbn.phireworksreignited.config.ToggleMode;
 import net.crbn.phireworksreignited.firework.FireworkLaunchService;
 import net.crbn.phireworksreignited.firework.FireworkPropertyResolver;
-import net.crbn.phireworksreignited.launcher.menu.LauncherMenu;
+import net.crbn.phireworksreignited.menu.LauncherMenu;
 import net.crbn.phireworksreignited.registry.ModBlockEntities;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
@@ -118,10 +125,10 @@ public final class LauncherBlockEntity extends BaseContainerBlockEntity {
 
         if (this.configuration.launchMode() != LaunchMode.CONTINUOUS) {
             this.cancelScheduledLaunch();
-        } else if (buttonId == net.crbn.phireworksreignited.launcher.menu.LauncherMenu.BUTTON_LAUNCH_MODE) {
+        } else if (buttonId == LauncherMenu.BUTTON_LAUNCH_MODE) {
             this.launch(serverLevel, LauncherBlock.getSignalStrength(serverLevel, this.worldPosition));
             this.scheduleNextLaunch(serverLevel);
-        } else if (buttonId == net.crbn.phireworksreignited.launcher.menu.LauncherMenu.BUTTON_INTERVAL) {
+        } else if (buttonId == LauncherMenu.BUTTON_INTERVAL) {
             this.scheduleNextLaunch(serverLevel);
         }
     }

@@ -1,7 +1,7 @@
 package net.crbn.phireworksreignited.registry;
 
 import net.crbn.phireworksreignited.PhireworksReignited;
-import net.crbn.phireworksreignited.launcher.LauncherBlock;
+import net.crbn.phireworksreignited.block.LauncherBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;

@@ -1,4 +1,4 @@
-package net.crbn.phireworksreignited.launcher;
+package net.crbn.phireworksreignited.config;
 
 public enum ToggleMode {
     RANDOM,

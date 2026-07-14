@@ -1,7 +1,7 @@
 package net.crbn.phireworksreignited.registry;
 
 import net.crbn.phireworksreignited.PhireworksReignited;
-import net.crbn.phireworksreignited.launcher.LauncherBlockEntity;
+import net.crbn.phireworksreignited.blockentity.LauncherBlockEntity;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.neoforged.bus.api.IEventBus;

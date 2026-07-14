@@ -1,13 +1,13 @@
-package net.crbn.phireworksreignited.launcher.menu;
+package net.crbn.phireworksreignited.menu;
 
+import net.crbn.phireworksreignited.blockentity.LauncherBlockEntity;
+import net.crbn.phireworksreignited.config.HeightMode;
+import net.crbn.phireworksreignited.config.LaunchMode;
+import net.crbn.phireworksreignited.config.LauncherConfiguration;
+import net.crbn.phireworksreignited.config.ShapeSelection;
+import net.crbn.phireworksreignited.config.TemplateMode;
+import net.crbn.phireworksreignited.config.ToggleMode;
 import net.crbn.phireworksreignited.firework.FireworkTemplateReader;
-import net.crbn.phireworksreignited.launcher.HeightMode;
-import net.crbn.phireworksreignited.launcher.LaunchMode;
-import net.crbn.phireworksreignited.launcher.LauncherBlockEntity;
-import net.crbn.phireworksreignited.launcher.LauncherConfiguration;
-import net.crbn.phireworksreignited.launcher.ShapeSelection;
-import net.crbn.phireworksreignited.launcher.TemplateMode;
-import net.crbn.phireworksreignited.launcher.ToggleMode;
 import net.crbn.phireworksreignited.registry.ModBlocks;
 import net.crbn.phireworksreignited.registry.ModMenus;
 import net.minecraft.core.BlockPos;

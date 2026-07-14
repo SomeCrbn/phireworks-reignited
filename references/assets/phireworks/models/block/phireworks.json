@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "phireworks:block/phireworks_side",
+    "north": "phireworks:block/phireworks_side",
+    "south": "phireworks:block/phireworks_side",
+    "east": "phireworks:block/phireworks_side",
+    "west": "phireworks:block/phireworks_side",
+    "up": "phireworks:block/phireworks_top",
+    "down": "phireworks:block/phireworks_bottom"
+  }
+}

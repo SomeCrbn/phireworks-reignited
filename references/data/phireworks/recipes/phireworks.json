@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RGB",
+    "PDP",
+    "gCg"
+  ],
+  "key": {
+    "R": {
+      "tag": "forge:dyes/red"
+    },
+    "G": {
+      "tag": "forge:dyes/green"
+    },
+    "B": {
+      "tag": "forge:dyes/blue"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "D": {
+      "tag": "forge:gems/diamond"
+    },
+    "g": {
+      "item": "minecraft:gunpowder"
+    },
+    "C": {
+      "item": "minecraft:fire_charge"
+    }
+  },
+  "result": {
+    "item": "phireworks:phireworks"
+  }
+}

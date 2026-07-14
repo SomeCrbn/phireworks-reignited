@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/world/item/component/FireworkExplosion$Shape",
+      "name": "PHIREWORKS_REIGNITED_RING",
+      "constructor": "(ILjava/lang/String;)V",
+      "parameters": [-1, "phireworks_reignited:ring"]
+    },
+    {
+      "enum": "net/minecraft/world/item/component/FireworkExplosion$Shape",
+      "name": "PHIREWORKS_REIGNITED_HEART",
+      "constructor": "(ILjava/lang/String;)V",
+      "parameters": [-1, "phireworks_reignited:heart"]
+    },
+    {
+      "enum": "net/minecraft/world/item/component/FireworkExplosion$Shape",
+      "name": "PHIREWORKS_REIGNITED_SPIRAL",
+      "constructor": "(ILjava/lang/String;)V",
+      "parameters": [-1, "phireworks_reignited:spiral"]
+    }
+  ]
+}

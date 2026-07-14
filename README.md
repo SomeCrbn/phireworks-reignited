@@ -1,25 +1,21 @@
+# Phireworks: Reignited
 
-Installation information
-=======
+Phireworks: Reignited is a standalone NeoForge mod for Minecraft 1.21.1. It adds a vanilla-style redstone firework launcher designed to be useful immediately while supporting deeper customization when desired.
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+The project is a new implementation written from scratch. It does not depend on the original Phireworks mod.
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+## Development
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+- Minecraft 1.21.1
+- NeoForge 21.1.235
+- Java 21
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+Build with the included Gradle wrapper:
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+```text
+./gradlew build
+```
+
+## License
+
+This project is available under the MIT License. See `LICENSE.txt`.

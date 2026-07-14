@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: Phireworks
+Specification-Vendor: HorribleNerd
+Specification-Version: 1
+Implementation-Title: Phireworks
+Implementation-Version: 1.2.3
+Implementation-Vendor: HorribleNerd
+Implementation-Timestamp: 2022-06-24T12:27:43+0200
+
